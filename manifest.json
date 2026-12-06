@@ -1,0 +1,15 @@
+{
+  "name": "रुद्रराज Kids",
+  "short_name": "रुद्रराज Kids",
+  "description": "Rudraraj Kids - learning app with ABC, numbers, tables and 20 games with 100 levels each. Owner: Krushna Kamble.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#e6f6ff",
+  "theme_color": "#1fb6ee",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
